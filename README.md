@@ -35,7 +35,7 @@ Four additional analytical columns are used:
 | Weekday | Day-of-week transaction analysis |
 | Hour | Hourly transaction analysis |
 
-**Dataset source:** Kaggle. The exact dataset link and redistribution terms should be confirmed before publishing.
+**Dataset Source:** [Trends Product Coffee Shop Sales Revenue Dataset – Kaggle](https://www.kaggle.com/datasets/agungpambudi/trends-product-coffee-shop-sales-revenue-dataset)
 
 ## Tools and Techniques
 
